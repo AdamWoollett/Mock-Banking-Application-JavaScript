@@ -13,8 +13,7 @@ A preview of what this project looks like when deployed can also be viewed on Ve
 ## Project Structure
 ```
 Mock-Banking-Application-JavaScript/
-└─Project-Photos                     # Screenshots of the project deployment on Vercel for easy reference
-├    └─ Reference_Image.png
+└─Project-Photos/                    # Screenshots of the project deployment on Vercel for easy reference.
 ├─ README.md
 ├─ bankAccount.js                    # Script file that contains the BankAccount class and functions that directly involve handling money.
 ├─ index.html                        # Landing page.
