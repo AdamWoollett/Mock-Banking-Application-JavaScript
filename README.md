@@ -19,3 +19,6 @@ Mock-Banking-Application-JavaScript/
 ├─ index.html                        # Landing page.
 └─ script.js                         # Main script that handles more general page function.
 ```
+
+## Installation
+The project files can be downloaded as-is, and the website can be launched by opening index.html in a web browser.
